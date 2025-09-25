@@ -5,3 +5,5 @@ Fresa
 Piña
 Mango
 Durazno
+Naranja
+Fresa
